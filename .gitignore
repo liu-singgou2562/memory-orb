@@ -1,0 +1,11 @@
+# 本地运行产物
+Screenshots/
+editor.log
+crash.log
+autostart.log
+*.log
+
+# 编辑器 / IDE
+.vs/
+.idea/
+*.user
